@@ -2,6 +2,7 @@
 <head>
 <style>
 body {background-img:vipin.jfif;}
+h1 { background-color:yellow;}
 </style>
 </head>
 <body>
