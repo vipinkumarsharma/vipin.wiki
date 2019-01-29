@@ -1,2 +1,5 @@
-![](C:\xampp\htdocs\first site)
+<html>
+<body>
 Welcome to the vipin wiki!
+</body>
+</html>
