@@ -1,5 +1,5 @@
 <html>
 <body>
-Welcome to the vipin wiki!
+<h1>Welcome to the vipin wiki!</h1>
 </body>
 </html>
